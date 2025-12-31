@@ -2,7 +2,7 @@
 
 # 🌼 Welcome to Wishing On Dandelions 🌼
 
-<img src="https://raw.githubusercontent.com/willow788/Wishing-On-Dandelions/main/Demonstration/Dandelions. png" alt="Dandelion Tree" width="700px"/>
+<img src="https://raw.githubusercontent.com/willow788/Wishing-On-Dandelions/main/Demonstration/Dandelions.png" alt="Dandelion Tree" width="700px"/>
 
 ### ✨ *"Make a wish and place it in your heart"* ✨
 
